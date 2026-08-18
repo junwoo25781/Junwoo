@@ -1,0 +1,28 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Kovács;János;;;
+FN:Kovács János
+PHOTO;TYPE=JPEG;ENCODING=BASE64:/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAP
+ ...[base64 encoded image data string goes here]...
+TEL;TYPE=CELL:+36301234567
+BEGIN:VCARD
+VERSION:3.0
+N:Kovács;János;Péter;dr.;
+FN:dr. Kovács János Péter
+ORG:Példa Kft.;Fejlesztési Osztály
+TITLE:Szoftverfejlesztő
+TEL;TYPE=CELL,VOICE:+36301234567
+TEL;TYPE=WORK,VOICE:+3619876543
+ADR;TYPE=WORK,POSTAL:;;Puskás Tivadar út 14.;Budapest;;1117;Magyarország
+EMAIL;TYPE=PREF,INTERNET:janos.kovacs@example.hu
+URL:https://example.hu
+BDAY:1985-03-15
+PHOTO;TYPE=JPEG;ENCODING=b;ENCODING=BASE64:
+ /9j/4AAQSkZJRgABAQEASABIAAD/2wBDAP////////////////////////////////////
+ //////////////////////////////////////////////////////////////////////
+ //////////////////////wAARCAABAAERAgEBAgEBAQf/xAAZRAEAAAAAAAAAAAAAAAAA
+ AAAAChAAAAEAAAAAAAAAAAAAAAAAAAAB/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwB
+ AQACEQEDEQH/2wBDAP////////////////////////////////////////////////////
+ //////////////////////////////////////////////////////////////////////
+ //////////////////////yH5BAEAAAAALAAAAAABAAEAAAIBRAA7
+END:VCARD
